@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Briefing de identidade visual</title>
+<meta name="claude:search" content="Formulário de briefing para clientes de identidade visual, no estilo de um laboratório de marca. O cliente responde perguntas sobre história, propósito, atributos, público, voz, concorrentes, referências visuais e aplicações, e no final exporta as respostas num PDF A4 personalizado para enviar ao designer. Visual cinza-claro com linhas finas, títulos em pílula preta e destaque magenta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efefed,#131313);--ink:light-dark(#111,#f2f2f0);--line:light-dark(#d6d6d2,#2e2e2e);--card:light-dark(#f8f8f6,#1b1b1b);--mute:light-dark(#5b5b58,#a5a5a0);--acc:light-dark(#d4116f,#ff4fa3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:700;letter-spacing:-.02em}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+.pill{background:var(--ink);color:var(--bg);border-radius:.28em;padding:0 .22em .04em}
+button,input,textarea,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{border-bottom:1px solid var(--line);background:linear-gradient(var(--line),var(--line)) 0 62%/100% 1px no-repeat}
+.hg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);min-height:min(78vh,640px)}
+.hg>div{padding:56px 28px 40px;border-left:1px solid var(--line)}
+.hg>div:last-child{border-right:1px solid var(--line)}
+.hero h1{font-size:clamp(40px,7vw,76px);display:flex;align-items:center;gap:.18em;flex-wrap:wrap}
+.lead{font-weight:500;font-size:18px;max-width:30ch;margin:22px 0 0}
+.how{color:var(--mute);font-size:15px;max-width:44ch;margin:18px 0 0}
+.idx{display:grid;gap:18px;margin-top:8px}
+.idx a{color:inherit;text-decoration:none;display:block;border-top:1px solid var(--line);padding-top:12px}
+.idx b{font-size:20px;display:block}
+.idx span{color:var(--mute);font-size:14px}
+.sig{display:flex;align-items:center;gap:10px;margin-top:36px;font-size:14px}
+.sig svg{width:40px;height:40px;flex:none}
+.sig span{border:1.5px solid var(--ink);border-radius:99px;padding:2px 12px}
+@media(max-width:780px){.hg{grid-template-columns:1fr;min-height:0}.hg>div{border-right:1px solid var(--line);padding:36px 20px}.hero{background:none}}
+</style>
+<header class="hero">
+  <div class="wrap hg">
+    <div>
+      <h1>O <span class="pill">laboratório</span></h1>
+      <p class="lead">Briefing de identidade visual. Onde histórias, ideias e perspectivas se transformam em identidade.</p>
+      <p class="how">Leva cerca de 20 minutos. Não existe resposta errada: escreva do jeito que você falaria numa conversa. O que você não souber, pode deixar em branco. Suas respostas ficam guardadas neste navegador enquanto você preenche.</p>
+      <div class="sig">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="currentColor"/><path d="M16 9h8M17.5 9v8.5L11 29.5a2.2 2.2 0 0 0 1.9 3.3h14.2a2.2 2.2 0 0 0 1.9-3.3L22.5 17.5V9" fill="none" stroke="var(--bg)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M14.2 25h11.6l3.2 5.2H11z" fill="var(--bg)"/></svg>
+        <span>@matheeeeeeeeus</span>
+      </div>
+    </div>
+    <div>
+      <nav class="idx" aria-label="Etapas">
+        <a href="#conexao"><b>1.0 Conexão</b><span>Imersão na história · Quem, o quê, por quê e como</span></a>
+        <a href="#experimentacao"><b>2.0 Experimentação</b><span>Atributos da marca · Público, cultura, voz, benefício e impacto</span></a>
+        <a href="#analise"><b>3.0 Análise</b><span>Concorrentes · Referências visuais · Marcas que inspiram</span></a>
+        <a href="#aplicacao"><b>4.0 Aplicação</b><span>Onde a marca vai viver · Prazos e detalhes</span></a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:18px;height:56px}
+.bar nav{display:flex;gap:6px;flex:1}
+.bar nav a{flex:none;color:inherit;text-decoration:none;font-size:14px;font-weight:500;padding:6px 12px;border-radius:99px}
+.bar nav a:hover{background:var(--card)}
+.prog{flex:none;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
+.track{width:110px;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+@media(max-width:600px){.track{width:56px}.bar .wrap{gap:10px}}
+</style>
+<div class="bar">
+  <div class="wrap">
+    <nav class="scroll" aria-label="Seções">
+      <a href="#conexao">1.0 Conexão</a><a href="#experimentacao">2.0 Experimentação</a><a href="#analise">3.0 Análise</a><a href="#aplicacao">4.0 Aplicação</a><a href="#finalizar">Enviar</a>
+    </nav>
+    <div class="prog"><span id="pt">0 de 0</span><div class="track"><i id="pb"></i></div></div>
+  </div>
+</div>
+
+<style>
+.sec{border-bottom:1px solid var(--line)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px;padding:64px 0 28px;align-items:end}
+.sh h2{font-size:clamp(34px,5vw,52px);display:flex;gap:.25em;align-items:baseline;flex-wrap:wrap}
+.sh h2 small{font-size:.42em;font-weight:600;color:var(--acc);letter-spacing:0}
+.sh p{margin:0;color:var(--mute);max-width:60ch}
+.sub{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:28px;border-top:1px solid var(--line);padding:32px 0 44px}
+.sub>h3{font-size:22px}
+.sub>h3 em{display:block;font-style:normal;font-weight:500;font-size:14px;color:var(--mute);margin-top:8px;letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 20px}
+.f{display:grid;gap:6px;align-content:start}
+.f.w{grid-column:1/-1}
+.q{font-weight:600;font-size:16px}
+.h{font-size:13.5px;color:var(--mute);margin-top:-3px}
+input[type=text],textarea,select{width:100%;font-size:16px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 13px;min-height:46px}
+textarea{min-height:110px;resize:vertical;line-height:1.5}
+input[type=text]:focus,textarea:focus,select:focus{border-color:var(--ink);outline:none}
+@media(max-width:780px){.sh,.sub{grid-template-columns:1fr;gap:14px}.grid{grid-template-columns:1fr}.sh{padding-top:44px}}
+</style>
+<form id="bf" autocomplete="off">
+
+<section class="sec" id="conexao" data-s="1.0 Conexão">
+  <div class="wrap">
+    <div class="sh"><h2>1.0 <span class="pill">Conexão</span></h2><p>Primeiro quero conhecer você e a marca: de onde ela vem, o que ela é e por que existe. É daqui que sai a matéria-prima de todo o resto.</p></div>
+
+    <div class="sub">
+      <h3>1.1 Imersão<em>Necessidades e história</em></h3>
+      <div class="grid">
+        <label class="f"><span class="q">Seu nome</span><input type="text" id="nome"></label>
+        <label class="f"><span class="q">WhatsApp ou e-mail</span><input type="text" id="contato"></label>
+        <label class="f"><span class="q">Nome da marca</span><span class="h">Se ainda não estiver decidido, escreva as opções que está considerando.</span><input type="text" id="marca"></label>
+        <label class="f"><span class="q">O que o nome significa?</span><span class="h">A origem, um trocadilho, uma homenagem…</span><input type="text" id="nomesig"></label>
+        <label class="f"><span class="q">Segmento e o que vende</span><span class="h">Ex.: confeitaria artesanal, cookies e presentes.</span><input type="text" id="segmento"></label>
+        <label class="f"><span class="q">Cidade e região onde atua</span><span class="h">Inclua se vende online ou para outras cidades.</span><input type="text" id="cidade"></label>
+        <label class="f w"><span class="q">Em que momento a marca está?</span>
+          <select id="momento"><option value="">Escolha uma opção</option><option>Marca nova, ainda não lançada</option><option>Já funciona, mas não tem identidade definida</option><option>Já tem identidade e quer renovar (rebranding)</option></select></label>
+        <label class="f w"><span class="q">Conte a história da marca</span><span class="h">Como nasceu, quem está por trás, o que fez você começar.</span><textarea id="historia"></textarea></label>
+        <label class="f w"><span class="q">Por que buscar uma identidade visual agora?</span><span class="h">O que você espera que mude no negócio depois dela.</span><textarea id="motivo"></textarea></label>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>1.2 Briefing<em>Quem, o quê, por quê e como. Responda cada uma em uma ou duas frases.</em></h3>
+      <div class="grid">
+        <label class="f"><span class="q">Quem?</span><span class="h">Quem é a marca e que personalidade ela quer transmitir.</span><textarea id="quem"></textarea></label>
+        <label class="f"><span class="q">O quê?</span><span class="h">O que ela oferece: produto, serviço, experiência.</span><textarea id="oque"></textarea></label>
+        <label class="f"><span class="q">Por quê?</span><span class="h">O propósito, o que move a marca além de vender.</span><textarea id="porque"></textarea></label>
+        <label class="f"><span class="q">Como?</span><span class="h">O jeito de fazer e os detalhes que a diferenciam.</span><textarea id="como"></textarea></label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.att .how2{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.att .how2 i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px;border:1.5px solid var(--ink)}
+.att .how2 i.a{background:var(--ink)}.att .how2 i.b{border-color:var(--acc)}
+.pills{display:grid;grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:8px;margin-top:6px}
+.p{min-height:44px;border:1.5px solid var(--ink);background:transparent;border-radius:10px;font-size:14px;font-weight:500;cursor:pointer;padding:6px 8px}
+.p[data-st="1"]{background:var(--ink);color:var(--bg)}
+.p[data-st="2"]{border-color:var(--acc);color:var(--acc);text-decoration:line-through}
+.cnt{font-size:14px;font-weight:600}.cnt b{color:var(--acc)}
+.note{font-size:13.5px;color:var(--acc);min-height:1.2em;margin:0}
+.rng{gap:14px}
+.r{display:grid;grid-template-columns:7.5em minmax(0,1fr) 7.5em;align-items:center;gap:12px;font-size:14px;font-weight:500}
+.r span:last-child{text-align:end}
+input[type=range]{width:100%;accent-color:var(--acc);height:44px;margin:0}
+@media(max-width:600px){.r{grid-template-columns:1fr 1fr}.r input{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="sec" id="experimentacao" data-s="2.0 Experimentação">
+  <div class="wrap">
+    <div class="sh"><h2>2.0 <span class="pill">Experimentação</span></h2><p>Agora a gente começa a dar forma à personalidade da marca: como ela é, com quem ela fala e de que jeito.</p></div>
+
+    <div class="sub">
+      <h3>2.1 Atributos de marca<em>Adjetivos e características</em></h3>
+      <div class="grid">
+        <div class="f w att">
+          <span class="q">Quais palavras descrevem a marca?</span>
+          <div class="how2"><span><i class="a"></i>1 toque: a marca é assim (até 5)</span><span><i class="b"></i>2 toques: a marca não é assim</span><span>3 toques: desmarca</span></div>
+          <div class="pills" id="pills"></div>
+          <p class="cnt"><b id="pc">0</b> de 5 escolhidas · <span id="pn">0</span> marcadas como “não é”</p>
+          <p class="note" id="pmsg" aria-live="polite"></p>
+        </div>
+        <label class="f w"><span class="q">Se a marca fosse uma pessoa, como ela seria?</span><span class="h">Idade, estilo, como se veste, onde gosta de estar, como trata as pessoas.</span><textarea id="persona"></textarea></label>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>2.2 Visão geral<em>Público, cultura, voz, benefício e impacto</em></h3>
+      <div class="grid">
+        <label class="f w"><span class="q">Público: quem é o cliente ideal?</span><span class="h">Idade, gênero, onde mora, estilo de vida, interesses.</span><textarea id="publico"></textarea></label>
+        <label class="f"><span class="q">Por que esse cliente compra de você?</span><span class="h">Para consumo próprio, presentear, ocasiões especiais, praticidade…</span><textarea id="compra"></textarea></label>
+        <label class="f"><span class="q">Cultura: quais valores a marca não abre mão?</span><span class="h">O que ela acredita e como se comporta.</span><textarea id="cultura"></textarea></label>
+        <div class="f w rng">
+          <span class="q">Voz: como a marca deve soar?</span><span class="h">Arraste para o lado que mais combina. No meio é equilíbrio.</span>
+          <div class="r"><span>Formal</span><input type="range" id="v1" min="1" max="5" value="3" aria-label="Formal ou descontraída"><span>Descontraída</span></div>
+          <div class="r"><span>Séria</span><input type="range" id="v2" min="1" max="5" value="3" aria-label="Séria ou divertida"><span>Divertida</span></div>
+          <div class="r"><span>Clássica</span><input type="range" id="v3" min="1" max="5" value="3" aria-label="Clássica ou moderna"><span>Moderna</span></div>
+          <div class="r"><span>Sóbria</span><input type="range" id="v4" min="1" max="5" value="3" aria-label="Sóbria ou colorida"><span>Colorida</span></div>
+          <div class="r"><span>Delicada</span><input type="range" id="v5" min="1" max="5" value="3" aria-label="Delicada ou marcante"><span>Marcante</span></div>
+          <div class="r"><span>Exclusiva</span><input type="range" id="v6" min="1" max="5" value="3" aria-label="Exclusiva ou acessível"><span>Acessível</span></div>
+        </div>
+        <label class="f w"><span class="q">Tem alguma expressão ou jeito de falar que é a cara da marca?</span><span class="h">Gírias, bordões, palavras que você sempre usa com os clientes.</span><input type="text" id="expressao"></label>
+        <label class="f"><span class="q">Benefício: o que o cliente ganha ao escolher você?</span><span class="h">Seu diferencial em relação aos concorrentes.</span><textarea id="beneficio"></textarea></label>
+        <label class="f"><span class="q">Impacto: que lembrança você quer deixar?</span><span class="h">Daqui a alguns anos, como quer que as pessoas lembrem da marca.</span><textarea id="impacto"></textarea></label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.chk .opts{display:flex;flex-wrap:wrap;gap:8px}
+.chk label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:99px;font-size:14px;font-weight:500;cursor:pointer;background:var(--card)}
+.chk input[type=checkbox]{position:absolute;opacity:0;width:1px;height:1px}
+.chk label:has(:checked){border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.chk label:has(:focus-visible){outline:2px solid var(--acc);outline-offset:2px}
+.sw{width:16px;height:16px;border-radius:50%;border:1px solid rgba(127,127,127,.5);flex:none}
+.chk input[type=text]{margin-top:4px}
+</style>
+<section class="sec" id="analise" data-s="3.0 Análise">
+  <div class="wrap">
+    <div class="sh"><h2>3.0 <span class="pill">Análise</span></h2><p>Por fim, o que existe lá fora: quem disputa a atenção do seu cliente e quais referências fazem sentido pra você.</p></div>
+
+    <div class="sub">
+      <h3>3.1 Benchmark<em>Análise de concorrentes</em></h3>
+      <div class="grid">
+        <label class="f w"><span class="q">Quem são seus principais concorrentes?</span><span class="h">Nome e @ do Instagram. Podem ser da sua cidade ou de fora.</span><textarea id="concorrentes"></textarea></label>
+        <label class="f"><span class="q">O que você admira neles?</span><textarea id="admira"></textarea></label>
+        <label class="f"><span class="q">O que eles fazem que você não quer repetir?</span><textarea id="evitar"></textarea></label>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>3.2 Pesquisa visual<em>Referências e inspirações</em></h3>
+      <div class="grid">
+        <label class="f w"><span class="q">Marcas que você admira, de qualquer segmento</span><span class="h">E o que te chama atenção em cada uma.</span><textarea id="admiradas"></textarea></label>
+        <div class="f w chk"><span class="q">Cores que você gostaria de ver na marca</span><span class="h">Marque quantas quiser. Não é decisão final, é ponto de partida.</span><div class="opts" id="cores"></div><input type="text" id="coresobs" aria-label="Outra cor ou observação" placeholder="Outra cor ou observação"></div>
+        <label class="f"><span class="q">Cores que devem ser evitadas</span><input type="text" id="coresevitar"></label>
+        <label class="f"><span class="q">Elementos ou símbolos que você imagina</span><span class="h">Um mascote, um ingrediente, um objeto, um traço da cidade…</span><input type="text" id="simbolos"></label>
+        <div class="f w chk"><span class="q">Que tipo de logo te atrai?</span><div class="opts" id="logos"></div></div>
+        <label class="f w"><span class="q">Links de referências</span><span class="h">Pasta do Pinterest, perfis do Instagram, Behance… um link por linha.</span><textarea id="links"></textarea></label>
+      </div>
+    </div>
+
+    <div class="sub">
+      <h3>3.3 Estudos de caso<em>Cases de sucesso</em></h3>
+      <div class="grid">
+        <label class="f w"><span class="q">Existe uma marca cuja trajetória você gostaria de seguir?</span><span class="h">Pode ser grande ou pequena. Conte o que te inspira nela.</span><textarea id="caso"></textarea></label>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="aplicacao" data-s="4.0 Aplicação">
+  <div class="wrap">
+    <div class="sh"><h2>4.0 <span class="pill">Aplicação</span></h2><p>Onde a identidade vai viver no dia a dia. Isso me ajuda a pensar a marca para funcionar bem desde as primeiras peças.</p></div>
+    <div class="sub">
+      <h3>4.1 Pontos de contato<em>Prazos e detalhes práticos</em></h3>
+      <div class="grid">
+        <div class="f w chk"><span class="q">Onde a marca vai aparecer primeiro?</span><div class="opts" id="aplic"></div><input type="text" id="aplicobs" aria-label="Outros pontos de contato" placeholder="Outros"></div>
+        <label class="f w"><span class="q">Já existe algum material da marca?</span><span class="h">Logo antigo, fotos, embalagens. Diga o que gostaria de manter.</span><textarea id="existente"></textarea></label>
+        <label class="f"><span class="q">Prazo ou data importante</span><span class="h">Lançamento, inauguração, evento.</span><input type="text" id="prazo"></label>
+        <label class="f"><span class="q">Restrições ou exigências</span><span class="h">Custo de impressão, cor obrigatória, normas do setor.</span><input type="text" id="restricoes"></label>
+        <label class="f w"><span class="q">Algo mais que eu precise saber?</span><textarea id="extra"></textarea></label>
+      </div>
+    </div>
+  </div>
+</section>
+</form>
+
+<style>
+.fin{background:var(--ink);color:var(--bg);padding:64px 0 72px}
+.fin .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px}
+.fin h2{font-size:clamp(34px,5vw,52px)}
+.fin p{margin:14px 0 0;max-width:46ch;opacity:.8}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.steps li{display:flex;align-items:center;gap:14px;font-weight:500;font-size:17px;border-bottom:1px solid color-mix(in srgb,var(--bg) 25%,transparent);padding-bottom:10px}
+.steps b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--bg);color:var(--ink);flex:none}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.b{min-height:46px;padding:10px 20px;border-radius:99px;border:1.5px solid var(--bg);background:var(--bg);color:var(--ink);font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;font-size:15px}
+.b.o{background:transparent;color:var(--bg)}
+.b.k{background:var(--acc);border-color:var(--acc);color:#fff}
+#cmsg{font-size:14px;margin-top:10px;min-height:1.3em}
+.foot{padding:24px 0;font-size:13px;color:var(--mute)}
+@media(max-width:780px){.fin .g{grid-template-columns:1fr}}
+</style>
+<section class="fin" id="finalizar">
+  <div class="wrap g">
+    <div>
+      <h2>Pronto para a reação.</h2>
+      <p>Terminou? Exporte suas respostas em PDF e me envie o arquivo pelo WhatsApp ou e-mail. Se quiser completar algo depois, é só voltar às seções e exportar de novo.</p>
+    </div>
+    <div>
+      <ol class="steps">
+        <li><b>1</b>Revise as seções acima</li>
+        <li><b>2</b>Toque em Exportar respostas em PDF</li>
+        <li><b>3</b>Envie o arquivo para @matheeeeeeeeus</li>
+      </ol>
+      <div class="btns">
+        <button type="button" class="b k" id="pdf">Exportar respostas em PDF</button>
+        <button type="button" class="b o" id="limpar">Limpar formulário</button>
+      </div>
+      <p id="cmsg" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+<footer class="foot"><div class="wrap">O laboratório · Briefing de identidade visual · @matheeeeeeeeus</div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+{
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const ATTR = ['Divertida','Irreverente','Encantadora','Retrô','Sofisticada','Comunicativa','Singular','Futurista','Misteriosa','Lúdica','Autêntica','Carismática','Convidativa','Minimalista','Despojada','Informal','Tradicional','Orgânica','Nostálgica','Elegante','Ousada','Acolhedora','Energética','Colorida','Extravagante','Artesanal','Transparente','Sustentável','Discreta','Atrevida','Inovadora','Afetuosa','Contagiante','Delicada','Acessível','Personalizada','Natural','Séria','Empática','Rústica','Descontraída','Aconchegante','Moderna','Marcante','Exclusiva','Confiável','Versátil','Clássica','Humana','Experimental'];
+const CORES = [['Rosa','#f2a7c3'],['Vermelho','#d62828'],['Laranja','#f77f00'],['Amarelo','#fcbf49'],['Verde','#2d9b5a'],['Azul','#2f6fd6'],['Roxo','#7b4fc9'],['Marrom','#7a4a2a'],['Bege / creme','#efe1c6'],['Preto','#111111'],['Branco','#ffffff'],['Cinza','#9a9a9a']];
+const LOGOS = ['Só o nome escrito (tipográfico)','Símbolo + nome','Mascote / personagem','Selo ou emblema','Monograma (iniciais)','Não sei, confio na proposta'];
+const APLIC = ['Instagram e redes sociais','Embalagens','Adesivos e etiquetas','Sacolas','Cartão de visita','Cardápio ou catálogo','Fachada e placa','Uniforme','Site','Papelaria','Brindes'];
+
+const chips = (el, arr, p) => $(el).innerHTML = arr.map((x, i) => {
+  const [t, c] = Array.isArray(x) ? x : [x];
+  return `<label><input type="checkbox" id="${p}${i}" value="${t}">${c ? `<span class="sw" style="background:${c}"></span>` : ''}${t}</label>`;
+}).join('');
+chips('#cores', CORES, 'cor'); chips('#logos', LOGOS, 'lg'); chips('#aplic', APLIC, 'ap');
+
+$('#pills').innerHTML = ATTR.map(w => `<button type="button" class="p" data-w="${w}">${w}</button>`).join('');
+let ps = {};
+const cnt = k => Object.values(ps).filter(v => v === k).length;
+const paintP = () => { $$('.p').forEach(b => b.dataset.st = ps[b.dataset.w] || 0); $('#pc').textContent = cnt(1); $('#pn').textContent = cnt(2); };
+
+const F = () => $$('#bf input, #bf textarea, #bf select');
+const raw = () => { const f = {}; F().forEach(e => { if (e.id) f[e.id] = e.type === 'checkbox' ? e.checked : e.value; }); return { f, p: ps }; };
+const load = d => {
+  if (!d || !d.f) return;
+  F().forEach(e => { if (e.id in d.f) e.type === 'checkbox' ? e.checked = !!d.f[e.id] : e.value = d.f[e.id]; });
+  ps = d.p || {};
+};
+const KEY = 'laboratorio-briefing-v1';
+const stored = () => { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } };
+
+const filled = f => {
+  if (f.classList.contains('att')) return Object.keys(ps).length > 0;
+  if (f.classList.contains('rng')) return [...f.querySelectorAll('input')].some(i => i.value !== '3');
+  if (f.classList.contains('chk')) return [...f.querySelectorAll('input')].some(i => i.type === 'checkbox' ? i.checked : i.value.trim());
+  const e = f.querySelector('input,textarea,select'); return !!(e && e.value.trim());
+};
+
+// Estrutura: seções → subseções → itens {q, t: 'text'|'pills'|'attr'|'scale', v}
+const collect = () => $$('#bf .sec').map(s => {
+  const [num, ...rest] = s.dataset.s.split(' ');
+  const subs = [...s.querySelectorAll('.sub')].map(sub => {
+    const items = [];
+    sub.querySelectorAll('.f').forEach(f => {
+      const q = f.querySelector('.q').textContent.trim();
+      if (f.classList.contains('att')) {
+        const a = k => Object.keys(ps).filter(w => ps[w] === k);
+        if (Object.keys(ps).length) items.push({ q, t: 'attr', v: { yes: a(1), no: a(2) } });
+      } else if (f.classList.contains('rng')) {
+        if (filled(f)) items.push({ q, t: 'scale', v: [...f.querySelectorAll('.r')].map(r => ({
+          l: r.children[0].textContent, r: r.children[2].textContent, n: +r.querySelector('input').value })) });
+      } else if (f.classList.contains('chk')) {
+        const c = [...f.querySelectorAll('input:checked')].map(i => i.value), o = f.querySelector('input[type=text]');
+        if (o && o.value.trim()) c.push(o.value.trim());
+        if (c.length) items.push({ q, t: 'pills', v: c });
+      } else {
+        const e = f.querySelector('input,textarea,select'), v = e ? e.value.trim() : '';
+        if (v) items.push({ q, t: 'text', v });
+      }
+    });
+    return { title: sub.querySelector('h3').firstChild.textContent.trim(), items };
+  }).filter(x => x.items.length);
+  return { num, title: rest.join(' '), subs };
+}).filter(s => s.subs.length);
+
+const makePDF = () => {
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({ unit: 'mm', format: 'a4' });
+  const W = 210, H = 297, M = 18, CW = W - 2 * M;
+  const INK = [17, 17, 17], MUTE = [96, 96, 92], LINE = [210, 210, 205], ACC = [212, 17, 111], BG = [239, 239, 237], WHITE = [255, 255, 255];
+  const pt = s => s * 0.3528; // pt → mm
+  let y = M, page = 1;
+
+  const bg = () => {
+    doc.setFillColor(...BG); doc.rect(0, 0, W, H, 'F');
+    doc.setDrawColor(...LINE); doc.setLineWidth(0.2);
+    doc.line(M - 6, 0, M - 6, H); doc.line(W - M + 6, 0, W - M + 6, H);
+  };
+  const footer = () => {
+    doc.setDrawColor(...LINE); doc.setLineWidth(0.2); doc.line(0, H - 12, W, H - 12);
+    doc.setFont('helvetica', 'normal'); doc.setFontSize(8); doc.setTextColor(...MUTE);
+    doc.text('O laboratório  ·  Briefing de identidade visual  ·  @matheeeeeeeeus', M, H - 6.5);
+    doc.text(String(page).padStart(2, '0'), W - M, H - 6.5, { align: 'right' });
+  };
+  const newPage = () => { footer(); doc.addPage(); page++; bg(); y = M; };
+  const need = h => { if (y + h > H - 18) newPage(); };
+
+  // pílula: retorna largura
+  const pill = (x, yy, text, o) => {
+    const size = o.size || 9, h = pt(size) * 2.1, padX = pt(size) * 0.9;
+    doc.setFont('helvetica', o.bold ? 'bold' : 'normal'); doc.setFontSize(size);
+    const w = doc.getTextWidth(text) + padX * 2;
+    if (o.fill) { doc.setFillColor(...o.fill); doc.roundedRect(x, yy, w, h, h * 0.3, h * 0.3, 'F'); }
+    if (o.stroke) { doc.setDrawColor(...o.stroke); doc.setLineWidth(0.35); doc.roundedRect(x, yy, w, h, h * 0.3, h * 0.3, 'S'); }
+    doc.setTextColor(...(o.color || INK));
+    doc.text(text, x + padX, yy + h / 2, { baseline: 'middle' });
+    if (o.strike) { doc.setDrawColor(...o.color); doc.setLineWidth(0.3); doc.line(x + padX, yy + h / 2, x + w - padX, yy + h / 2); }
+    return { w, h };
+  };
+  const pillFlow = (arr, o) => {
+    let x = M;
+    const h = pt(o.size || 9) * 2.1;
+    need(h + 2);
+    arr.forEach(t => {
+      doc.setFont('helvetica', o.bold ? 'bold' : 'normal'); doc.setFontSize(o.size || 9);
+      const w = doc.getTextWidth(t) + pt(o.size || 9) * 1.8;
+      if (x + w > W - M) { x = M; y += h + 2; need(h + 2); }
+      pill(x, y, t, o); x += w + 2;
+    });
+    y += h + 2;
+  };
+  const para = (t, size, color, style) => {
+    doc.setFont('helvetica', style || 'normal'); doc.setFontSize(size); doc.setTextColor(...color);
+    const lh = pt(size) * 1.45;
+    doc.splitTextToSize(t, CW).forEach(line => { need(lh); doc.text(line, M, y + pt(size)); y += lh; });
+  };
+
+  // ---------- capa ----------
+  bg();
+  doc.setFont('helvetica', 'bold'); doc.setFontSize(30); doc.setTextColor(...INK);
+  doc.text('O', M, y + 10);
+  const ow = doc.getTextWidth('O ');
+  doc.setFillColor(...INK);
+  const lw = doc.getTextWidth('laboratório') + 6;
+  doc.roundedRect(M + ow, y - 0.5, lw, 14, 3, 3, 'F');
+  doc.setTextColor(...WHITE); doc.text('laboratório', M + ow + 3, y + 10);
+  // ícone frasco
+  const fx = W - M - 12, fy = y;
+  doc.setFillColor(...INK); doc.roundedRect(fx, fy, 12, 12, 2.4, 2.4, 'F');
+  doc.setFillColor(...WHITE); doc.triangle(fx + 3, fy + 9.5, fx + 9, fy + 9.5, fx + 6, fy + 4, 'F');
+  doc.rect(fx + 5.2, fy + 2.4, 1.6, 2.6, 'F');
+  y += 20;
+  doc.setFont('helvetica', 'normal'); doc.setFontSize(10); doc.setTextColor(...MUTE);
+  doc.text('Briefing de identidade visual. Onde histórias, ideias e perspectivas se transformam em identidade.', M, y);
+  y += 8;
+  doc.setDrawColor(...LINE); doc.setLineWidth(0.3); doc.line(M, y, W - M, y); y += 9;
+
+  const marca = $('#marca').value.trim() || 'Marca sem nome';
+  doc.setFont('helvetica', 'bold'); doc.setFontSize(9); doc.setTextColor(...ACC);
+  doc.text('MARCA', M, y); y += 2;
+  para(marca, 24, INK, 'bold');
+  y += 1;
+  const meta = [$('#nome').value.trim(), $('#contato').value.trim(), new Date().toLocaleDateString('pt-BR')].filter(Boolean).join('   ·   ');
+  para(meta, 10, MUTE);
+  y += 6;
+
+  // ---------- seções ----------
+  collect().forEach(s => {
+    need(30);
+    doc.setDrawColor(...INK); doc.setLineWidth(0.5); doc.line(M, y, W - M, y); y += 5;
+    doc.setFont('helvetica', 'bold'); doc.setFontSize(16); doc.setTextColor(...INK);
+    doc.text(s.num, M, y + 8);
+    const nw = doc.getTextWidth(s.num + ' ');
+    pill(M + nw, y, s.title, { size: 16, bold: true, fill: INK, color: WHITE });
+    y += 14;
+    s.subs.forEach(sub => {
+      need(18);
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(9); doc.setTextColor(...ACC);
+      doc.text(sub.title.toUpperCase(), M, y + 3); y += 7;
+      sub.items.forEach(it => {
+        need(14);
+        para(it.q, 10.5, INK, 'bold'); y += 1;
+        if (it.t === 'text') para(it.v, 10, [55, 55, 52]);
+        else if (it.t === 'pills') pillFlow(it.v, { size: 9, stroke: INK, color: INK });
+        else if (it.t === 'attr') {
+          if (it.v.yes.length) { para('A marca é', 8.5, MUTE); y += 0.5; pillFlow(it.v.yes, { size: 9, bold: true, fill: INK, color: WHITE }); }
+          if (it.v.no.length) { y += 1; para('A marca não é', 8.5, MUTE); y += 0.5; pillFlow(it.v.no, { size: 9, stroke: ACC, color: ACC, strike: true }); }
+        } else if (it.t === 'scale') {
+          it.v.forEach(r => {
+            need(8);
+            doc.setFont('helvetica', 'normal'); doc.setFontSize(9.5); doc.setTextColor(...INK);
+            doc.text(r.l, M, y + 4);
+            const sx = M + 34, gap = 9;
+            doc.setDrawColor(...LINE); doc.setLineWidth(0.4); doc.line(sx, y + 3, sx + gap * 4, y + 3);
+            for (let i = 0; i < 5; i++) {
+              const cx = sx + i * gap;
+              if (i + 1 === r.n) { doc.setFillColor(...ACC); doc.circle(cx, y + 3, 2.1, 'F'); }
+              else { doc.setFillColor(...BG); doc.setDrawColor(...MUTE); doc.setLineWidth(0.3); doc.circle(cx, y + 3, 1.3, 'FD'); }
+            }
+            doc.text(r.r, sx + gap * 4 + 6, y + 4);
+            y += 7;
+          });
+        }
+        y += 2.5;
+        doc.setDrawColor(...LINE); doc.setLineWidth(0.2); doc.line(M, y, W - M, y);
+        y += 5;
+      });
+      y += 3;
+    });
+    y += 4;
+  });
+
+  if (!collect().length) para('Nenhuma resposta preenchida ainda.', 11, MUTE);
+  footer();
+  return { doc, name: 'Briefing ' + marca.replace(/[^\p{L}\p{N} _-]/gu, '').trim() + '.pdf' };
+};
+
+const refresh = () => {
+  const fs = $$('#bf .f'), n = fs.filter(filled).length;
+  $('#pt').textContent = n + ' de ' + fs.length;
+  $('#pb').style.width = (n / fs.length * 100) + '%';
+};
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(raw())); } catch (e) {} refresh(); };
+
+$('#pills').addEventListener('click', e => {
+  const b = e.target.closest('.p'); if (!b) return;
+  const w = b.dataset.w; let nx = ((ps[w] || 0) + 1) % 3;
+  $('#pmsg').textContent = '';
+  if (nx === 1 && cnt(1) >= 5) { nx = 2; $('#pmsg').textContent = 'Você já escolheu 5. Para trocar, desmarque uma delas.'; }
+  if (nx) ps[w] = nx; else delete ps[w];
+  paintP(); save();
+});
+$('#bf').addEventListener('input', save);
+$('#bf').addEventListener('change', save);
+$('#bf').addEventListener('submit', e => e.preventDefault());
+
+$('#pdf').addEventListener('click', async () => {
+  const msg = $('#cmsg');
+  if (!window.jspdf) { msg.textContent = 'O gerador de PDF ainda está carregando. Tente de novo em alguns segundos.'; return; }
+  if (!$('#marca').value.trim() || !$('#nome').value.trim()) {
+    msg.textContent = 'Preencha pelo menos seu nome e o nome da marca (seção 1.1) antes de exportar.';
+    $('#nome').scrollIntoView({ behavior: 'smooth', block: 'center' }); return;
+  }
+  try {
+    const { doc, name } = makePDF();
+    // Dentro do Claude: usa o recurso de downloads da página, se disponível; fora dele, baixa direto.
+    let dl = null;
+    if (window.claude?.use) dl = await Promise.race([window.claude.use('downloads').catch(() => null), new Promise(r => setTimeout(() => r(null), 1500))]);
+    if (dl) { await dl.save({ filename: name, data: doc.output('blob') }); msg.textContent = 'PDF gerado! Agora é só me enviar o arquivo.'; }
+    else if (window.claude) msg.textContent = 'Este link não permite baixar arquivos. Peça ao designer o link do formulário fora do Claude.';
+    else { doc.save(name); msg.textContent = 'PDF gerado! Agora é só me enviar o arquivo.'; }
+  } catch (e) { msg.textContent = 'O download não foi concluído. Tente de novo ou use outro navegador.'; }
+});
+
+let armed = false;
+$('#limpar').addEventListener('click', () => {
+  const b = $('#limpar');
+  if (!armed) { armed = true; b.textContent = 'Tem certeza? Toque de novo'; setTimeout(() => { armed = false; b.textContent = 'Limpar formulário'; }, 4000); return; }
+  armed = false; b.textContent = 'Limpar formulário';
+  $('#bf').reset(); ps = {}; paintP(); save(); $('#cmsg').textContent = 'Formulário limpo.';
+});
+
+const start = d => { load(d && d.f ? d : stored()); paintP(); refresh(); };
+const h = window.claude?.hot;
+h?.snapshot?.(() => raw());
+h?.ready ? h.ready(start) : start(h?.data);
+}
+</script>
+</body>
+</html>
